@@ -6,6 +6,7 @@ Options:
 
  `-G`: print groupnames also; `-s`: print tagnames instead of tag descriptions
 
-To remove exif metadata:
-========================
-    $ exiftool -all= FILES
+To remove EXIF metadata:
+====
+    $ exiftran -ai [*.jpg]
+    $ exiftool -overwrite_original -all= [*.jpg]
